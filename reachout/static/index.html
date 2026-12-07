@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="reachout-token" content="{{TOKEN}}">
+<title>Reachout</title>
+<link rel="preload" href="/static/fonts/plusjakarta.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/static/fonts/dmsans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<div class="topbar">
+<header>
+  <div class="brand">
+    <svg class="brand-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 237.343 79.885" role="img" aria-label="YAE" focusable="false"><path fill="#0f1626" d="M193.920 48.157L193.868 63.378L229.274 63.414C233.922 63.419 237.304 67.255 237.341 71.542C237.378 75.914 233.934 79.865 229.182 79.867L185.803 79.885C181.183 79.887 177.362 76.337 177.363 71.648L177.365 8.186C177.365 3.670 181.022 0.026 185.509 0.024L228.921 0.000C233.562 -0.002 237.087 3.417 237.329 7.722C237.582 12.234 234.278 16.100 229.574 16.481L193.898 16.478L193.878 31.734L219.804 31.750C224.323 32.178 227.452 35.916 227.300 40.223C227.149 44.527 223.726 48.025 219.209 48.160L193.920 48.157Z"/><path fill="#0f1626" d="M120.346 26.716L96.076 75.054C93.987 79.214 89.396 80.926 85.254 79.135C81.362 77.453 78.893 72.504 80.999 68.304L112.854 4.744C114.325 1.807 117.028 0.110 120.187 0.055C123.087 0.005 126.174 1.448 127.630 4.349L159.518 67.888C161.598 72.033 159.904 76.787 155.993 78.867C152.083 80.946 146.981 79.620 144.862 75.411L120.346 26.716Z"/><path fill="#0f1626" d="M44.980 43.043L44.966 71.370C44.964 76.035 41.528 79.663 36.965 79.829C32.728 79.983 28.498 76.601 28.490 71.964L28.445 43.093L2.071 13.652C-1.011 10.211 -0.547 5.101 2.758 2.126C5.901 -0.703 11.227 -0.795 14.307 2.633L36.695 27.545L58.993 2.731C62.099 -0.726 67.544 -0.786 70.774 2.236C74.117 5.364 74.248 10.448 71.111 13.942L44.980 43.043Z"/><path fill="#2f5bff" d="M125.580 63.802L115.015 63.802C114.031 63.802 113.233 63.004 113.233 62.020L113.233 51.455C113.233 50.471 114.031 49.673 115.015 49.673L125.580 49.673C126.564 49.673 127.362 50.471 127.362 51.455L127.362 62.020C127.362 63.004 126.564 63.802 125.580 63.802Z"/></svg>
+    <span class="brand-divider" aria-hidden="true"></span>
+    <h1>Reachout</h1>
+  </div>
+  <div id="statusline" aria-live="polite"></div>
+</header>
+<nav>
+  <button type="button" data-tab="dashboard" class="active">Dashboard</button>
+  <button type="button" data-tab="leads">Leads &amp; review</button>
+  <button type="button" data-tab="send">Send</button>
+  <button type="button" data-tab="followups">Follow-ups</button>
+  <button type="button" data-tab="jobs">E-commerce</button>
+  <button type="button" data-tab="learning">Learning</button>
+  <button type="button" data-tab="settings">Settings</button>
+</nav>
+</div>
+<main>
+  <section id="tab-dashboard">
+    <div class="card skeleton" aria-hidden="true"><div class="sk-line"></div><div class="sk-line"></div><div class="sk-line"></div></div>
+    <div class="card skeleton" aria-hidden="true"><div class="sk-line"></div><div class="sk-line"></div><div class="sk-line"></div></div>
+  </section>
+  <section id="tab-leads" hidden></section>
+  <section id="tab-send" hidden></section>
+  <section id="tab-followups" hidden></section>
+  <section id="tab-jobs" hidden>
+    <div id="ecom-bar"></div>
+    <div id="ecom-overview" hidden></div>
+    <div id="ecom-jobs" hidden></div>
+    <div id="ecom-amazon" hidden></div>
+  </section>
+  <section id="tab-learning" hidden></section>
+  <section id="tab-settings" hidden></section>
+</main>
+<div id="toast" role="status" hidden></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
